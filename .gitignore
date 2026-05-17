@@ -1,0 +1,15 @@
+node_modules/
+.env
+eventra.db
+public/qrcodes/*.png
+*.zip
+node/
+node_root/
+node_extracted/
+node2.zip
+node.zip
+node_official.zip
+fix_*.py
+fix_*.js
+lite-serve.js
+eventracp
